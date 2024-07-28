@@ -1,5 +1,14 @@
 # Contents
 
+- [Classes Review](#Classes-Review)
+- [**Important** note about EPPlus](#License-Context-for-EPPlus)
+- [Step-by-step guide](#Step-by-step-guide)
+  - [Define Data Class](#Define-Your-Data-Class)
+  - [Create the Excel Writer](#Create-the-Excel-Writer-for-Your-Data-Class)
+  - [Create the Excel Reader](#Create-the-Excel-Reader-for-Your-Data-Class)
+  - [Use Custom Reader and Writer](#Use-Your-Custom-Reader-and-Writer)
+
+
 # Classes Review
 
 _[Back to contents](#Contents)_
@@ -54,7 +63,7 @@ public class Person
 
 ## Create the Excel Writer for Your Data Class
 
-Create a class that inherits from [`ExcelWriterBase`](#Classes-Review) and implements the `Convert()` method to map data from an instance of your data class to an `ExcelPartRow`.
+Create a class that inherits from [`ExcelWriterBase`](#Classes-Review) and implements the `Convert()` method to map data from an instance of your data class to an [`ExcelPartRow`](#Classes-Review).
 
 ```C#
 public class PersonExcelWriter : ExcelWriterBase<Person>
@@ -78,7 +87,7 @@ public class PersonExcelWriter : ExcelWriterBase<Person>
 
 ## Create the Excel Reader for Your Data Class
 
-Create a class that inherits from ExcelReaerBase and implements the `Convert()` method to map data from an ExcelPartRow to an instance of your data class.
+Create a class that inherits from [`ExcelReaerBase`]((#Classes-Review)) and implements the `Convert()` method to map data from an [`ExcelPartRow`](#Classes-Review) to an instance of your data class.
 
 ```C#
 public class PersonExcelReader : ExcelReaderBase<Person>

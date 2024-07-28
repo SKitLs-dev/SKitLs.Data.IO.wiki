@@ -108,6 +108,27 @@ catch (Exception e)
 }
 ```
 
+The JSON result file
+
+```JSON
+[
+  {
+    "Id": 1,
+    "Name": "John Doe",
+    "Age": 30,
+    "Email": "john.doe@example.com",
+    "IsEnabled": true
+  },
+  {
+    "Id": 2,
+    "Name": "Jane Smith",
+    "Age": 25,
+    "Email": "jane.smith@example.com",
+    "IsEnabled": true
+  }
+]
+```
+
 # Excel
 
 See [Customizing-Excel page](https://github.com/SKitLs-dev/SKitLs.Data.IO/wiki/Customizing-Excel)

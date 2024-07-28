@@ -164,6 +164,9 @@ public class PersonExcelReader : ExcelReaderBase<Person>
 
 To read or write data using your custom Excel Reader and Writer, instantiate them and call the appropriate methods.
 
+_You can see that the implementation is completely similar to the JSON implementation except for the declaration of the reader and writer classes
+_
+
 ```C#
 ExcelPackage.LicenseContext = LicenseContext.NonCommercial;
 var path = "test/io_test.xlsx";

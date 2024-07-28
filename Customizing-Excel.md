@@ -1,6 +1,10 @@
 # Contents
 
 - [Classes Review](#Classes-Review)
+  - [ExcelIOBase](#ExcelIOBase)
+  - [ExcelWriterBase](#ExcelWriterBase)
+  - [ExcelReaderBase](#ExcelReaderBase)
+  - [ExcelPartRow](#ExcelPartRow)
 - [**Important** note about EPPlus](#License-Context-for-EPPlus)
 - [Step-by-step guide](#Step-by-step-guide)
   - [Define Data Class](#Define-Your-Data-Class)
@@ -10,6 +14,55 @@
 
 
 # Classes Review
+
+## ExcelIOBase
+
+`ExcelIOBase` - abstract class used to hold common properties.
+
+```C#
+// Gets or sets the data separator used for joining data fields.
+public static string DataSep { get; set; } = ";";
+
+// Gets or sets the row separator used for separating rows.
+public static string RowSep { get; set; } = "\n";
+
+// Gets or sets the name of the data source, defaulting to "Excel File".
+public static string SourceName { get; set; } = "Excel File";
+
+
+// Gets or sets the path to the Excel file.
+public string DataPath { get; set; }
+
+// Gets or sets the name of the worksheet within the Excel file.
+public string WorksheetName { get; set; }
+
+// Gets or sets the starting row index for reading/writing data from the worksheet.
+public int StartRow { get; set; } // > 0
+
+// Gets or sets the starting column index for reading/writing data from the worksheet.
+public int StartColumn { get; set; } // > 0
+
+// Gets or sets the ending column index for reading data from the worksheet.
+public int EndColumn { get; set; } // > 0
+
+// Gets or sets a value indicating whether to create a new list if the specified list does not exist.
+public bool CreateNewList { get; set; } = false;
+
+// Gets or sets a value indicating whether to handle inner exceptions during operations.
+public bool HandleInnerExceptions { get; set; } = false;
+```
+
+## ExcelWriterBase
+
+`ExcelWriterBase<TData> : ExcelIOBase, IDataReader<ExcelPartRow>` - the base class used to create custom [Excel writers](#Create-the-Excel-Writer-for-Your-Data-Class). Provides basic mechanics to write data, presented in `ExcelPartRow` form to a file. [Modified](#Create-the-Excel-Writer-for-Your-Data-Class) via `Convert()` method.
+
+## ExcelReaderBase
+
+`ExcelReaderBase<TData>` - the base class used to create custom [Excel readers](#Create-the-Excel-Reader-for-Your-Data-Class). Provides basic mechanics to read data from a file, returning `ExcelPartRow`. [Modified](#Create-the-Excel-Reader-for-Your-Data-Class) via `Convert()` method.
+
+## ExcelPartRow
+
+`ExcelPartRow` - helper class for storing intermediate form of data object when working with Excel. Contains an array of row column values.
 
 _[Back to contents](#Contents)_
 

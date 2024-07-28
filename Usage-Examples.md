@@ -6,7 +6,7 @@
 
 # Entity Framework
 
-Unlike the complexities of writing custom mappers in Excel, Ef and JSON are fairly easy to implement.
+Unlike the complexities of writing custom mappers in [Excel](https://github.com/SKitLs-dev/SKitLs.Data.IO/wiki/Customizing-Excel), Ef and JSON are fairly easy to implement.
 
 ```C#
 public class Person : ModelDso<int>
@@ -40,9 +40,11 @@ var writer = new DbWriter<Foo, long>(context)
 
 # JSON
 
-Unlike the complexities of writing custom mappers in Excel, Ef and JSON are fairly easy to implement.
+Unlike the complexities of writing custom mappers in [Excel](https://github.com/SKitLs-dev/SKitLs.Data.IO/wiki/Customizing-Excel), Ef and JSON are fairly easy to implement.
 
 You can customize `JsonSerializerSettings`, provided for every built instance, within the `JsonIOBase.DefaultJsonSerializerSettings` static property,
+
+You can see that the implementation is completely similar to the [Excel](https://github.com/SKitLs-dev/SKitLs.Data.IO/wiki/Customizing-Excel#Use-Your-Custom-Reader-and-Writer) implementation except for the declaration of the reader and writer classes.
 
 ```C#
 public class Person : ModelDso<int>
@@ -107,3 +109,5 @@ catch (Exception e)
 ```
 
 # Excel
+
+See [Customizing-Excel page](https://github.com/SKitLs-dev/SKitLs.Data.IO/wiki/Customizing-Excel)

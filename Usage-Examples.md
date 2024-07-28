@@ -1,3 +1,5 @@
+_Package version (last review): 2.0.0_
+
 # Contents
 
 - [Entity Framework (DbContext)](#Entity-Framework)

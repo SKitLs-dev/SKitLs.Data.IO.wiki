@@ -1,3 +1,5 @@
+_Package version (last review): 2.1.x_
+
 # HotIO Class (Beta)
 
 `HotIO` is a static class providing utility methods for saving and loading data to and from files.

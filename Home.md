@@ -68,7 +68,7 @@ result.Json().Save(path);
 
 More detailed [here](https://github.com/SKitLs-dev/SKitLs.Data.IO/wiki/IO-Shortcuts-(HotIO)).
 
-_(Back to contents)[#Contents]_
+_[Back to contents](#Contents)_
 
 
 # Usage Examples
@@ -79,11 +79,11 @@ Working with DbContext
 
 Working with JSON
 
-_(Back to contents)[#Contents]_
+_[Back to contents](#Contents)_
 
 
 # Conclusion
 
 SKitLs.Data.IO is your assistant in simplifying data handling. Forget about complex mappings and adaptations to new data storage methods. Use our interfaces and classes for quick and convenient reading and writing of data in various formats. Join the project and make your data work simpler and more efficient.
 
-_(Back to contents)[#Contents]_
+_[Back to contents](#Contents)_

@@ -1,4 +1,4 @@
-# HotIO Class
+# HotIO Class (Beta)
 
 `HotIO` is a static class providing utility methods for saving and loading data to and from files.
 
@@ -11,6 +11,7 @@ It supports operations for plain text and JSON data currently, and includes both
   - [Text Operations](#Text-Operations)
   - [JSON Operations](#JSON-Operations)
   - [Plain Text Operations](#Plain-Text-Operations)
+- [Notes](#Notes)
 
 # Features
 
@@ -131,5 +132,13 @@ var pairs = new Dictionary<string, string> { { "key1", "value1" }, { "key2", "va
 HotIO.SavePairs(pairs, "pairs.txt");
 await HotIO.SavePairsAsync(pairs, "pairs_async.txt");
 ```
+
+_[Back to contents](#Contents)_
+
+
+# Notes
+
+- Beta: This class is marked as beta (via `Obsolete`) and may not be fully tested.
+- Error Handling: Methods throw exceptions for invalid paths, file I/O errors, or JSON serialization/deserialization issues.
 
 _[Back to contents](#Contents)_
